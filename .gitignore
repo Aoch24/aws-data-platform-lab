@@ -11,3 +11,5 @@ override.tf.json
 # Credenciales / locales
 .env
 *.pem
+terraform.tfvars
+tfplan
