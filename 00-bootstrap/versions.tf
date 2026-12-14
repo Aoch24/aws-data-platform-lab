@@ -6,6 +6,13 @@ terraform {
       version = "~> 6.0"
     }
   }
+    backend "s3" {
+    bucket       = "tfstate-363687602807-us-east-2"
+    key          = "00-bootstrap/terraform.tfstate"
+    region       = "us-east-2"
+    encrypt      = true
+    use_lockfile = true
+  }
 }
 
 provider "aws" {
